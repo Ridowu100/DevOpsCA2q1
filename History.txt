@@ -1,0 +1,142 @@
+    1  curl -o mongodb-mongosh_1.10.6_amd64.deb https://downloads.mongodb.com/compass/mongodb-mongosh_1.10.6_amd64.deb
+    2  ```
+    3  sudo dpkg -i mongodb-mongosh_1.10.6_amd64.deb
+    4  ```
+    5  sudo dpkg -i mongodb-mongosh_1.10.6_amd64.deb
+    6  curl icanhazip.com
+    7  mongosh "mongodb+srv://cluster0.evz0908.mongodb.net/" --apiVersion 1 --username studemo4tall
+    8  mongosh "mongodb+srv://ridowu100_db_user:Montique123@cluster0.evz0908.mongodb.net/" --apiVersion 1
+    9  mongosh "mongodb+srv://ridowu100_db_user:Montique123@cluster0.gulrasq.mongodb.net/" --apiVersion 1
+   10  mongosh "mongodb://cluster0-shard-00-00.gulrasq.mongodb.net:27017,cluster0-shard-00-01.gulrasq.mongodb.net:27017,cluster0-shard-00-02.gulrasq.mongodb.net:27017/?replicaSet=atlas-13p681-shard-0" --ssl --username ridowu100_db_user --password Montique123
+   11  mkdir -p ~/devops/week1
+   12  cd ~/devops/week1
+   13  cat << 'EOF' > hellow.sh
+   14  #!/bin/bash
+   15  echo "Hello devops week1"
+   16  EOF
+   17  chmod +x hellow.sh
+   18  ./hellow.sh
+   19  git config --global user.name "Your GitHub Name"
+   20  git config --global user.email "your-gmail@gmail.com"
+   21  git init
+   22  git config --global user.name "richard idowu"
+   23  git config --global user.email "ridowu100@gmail.com"
+   24  git add hellow.sh
+   25  git commit -m "Initial commit: Add hellow.sh v1"
+   26  git branch -M main
+   27  git remote add origin https://github.com/Ridowu100/devopsWeek1.git
+   28  git push -u origin main
+   30  cat << 'EOF' > hellow.sh
+   31  #!/bin/bash
+   32  echo "Hello DEVOPS week1"
+   33  EOF
+   34  ./hellow.sh
+   35  git add hellow.sh
+   36  git commit -m "Update output text to Hello DEVOPS week1"
+   38  cd ~/devops
+   39  mkdir week2
+   40  cd week2
+   41  pwd
+   42  git clone https://github.com/Ridowu100/devopsWeek1.git .
+   43  ls
+   44  git log --oneline
+   45  nano hellow.sh
+   46  ./hellow.sh
+   47  git status
+   48  git add hellow.sh
+   49  git commit -m "Add third version of hellow.sh"
+   50  git push origin main
+   51  git log --oneline
+   52  git tag ver1 b1445bb
+   53  git tag ver2 0b3f6ea
+   54  git tag ver3 ed020eb
+   55  git tag
+   56  git push origin --tags
+   57  git clone https://github.com/Ridowu100/devopsWeek1.git .
+   58  git fetch --tags
+   59  git tag
+   60  git switch -c tag-test ver1
+   61  git branch
+   62  nano hellow.sh
+   63  ./hellow.sh
+   64  git add hellow.sh
+   65  git commit -m "Add tag test version"
+   66  git push -u origin tag-test
+   67  config set project [PROJECT_ID]`.
+   68  You can view your projects by running `gcloud projects list`config set project [PROJECT_ID]`.
+   69  You can view your projects by running `gclou
+   70  ls ~/devops
+   71  clear
+   72  ls ~/devops
+   73  cd ~/devops/week2
+   74  git log --oneline
+   75  cd ~/devops/week2
+   76  git log --oneline --decorate
+   77  git tag
+   78  git branch -a
+   79  ls -la ~/.ssh
+   80  ssh-keygen -t ed25519 -C "Ridowu100-cloudshell"
+   81  cat ~/.ssh/id_ed25519.pub
+   82  printf '%s\n' 'ssh-ed25519 AAAAC3NzaCl1ZDIlNTE5AAAAIPqnr/6nLlZBgHoox3aAMaXldJuTeUl3/YNr8f6tIRdA Ridowu100-cloudshell' | cmp - ~/.ssh/id_ed25519.pub && echo "EXACT MATCH" || echo "KEY DOES NOT MATCH"
+   83  cat ~/.ssh/id_ed25519.pub
+   84  ssh -T git@github.com
+   85  cd ~/devops
+   86  mkdir ca1
+   87  cd ca1
+   88  git clone git@github.com:pearse1104/X00215256.git .
+   89  echo "CA1 SSH push test successful" > hello.txt
+   90  cat hello.txt
+   91  git commit -m "Add CA1 test file"
+   92  git push -u origin HEAD
+   93  git add hello.txt
+   94  git commit -m "Add CA1 test file"
+   95  git push -u origin HEAD
+   96  cd ~/devops
+   97  git clone https://github.com/pearse1104/CA1-Software
+   98  cd CA1-SOFTWARE
+   99  cd CA1-Software
+  100  bash user-setup.sh
+  101  cat user.txt
+  102  git remote set url origin@github.com:Ridowu100/devopsCA1sw.git
+  103  git remote set-url origin@github.com:Ridowu100/devopsCA1sw.git
+  104  git add user-setup.sh user.txt
+  105  git commit -m "Add user setup"
+  106  git push -u origin main
+  107  git commit -m "Add user setup"
+  108  git push -u origin main
+  109  git remote set-url origin git@github.com:Ridowu100/devopsCA1sw.git
+  110  git remote -v
+  111  git push -u origin main
+  112  ssh -T git@github.com
+  113  git push -u origin main
+  114  redis-cli --version
+  115  PING
+  116  docker --version
+  117  docker info
+  118  docker run --name cassandra-lab -p 9042:9042 -d cassandra:latest
+  119  docker ps
+  120  git clone https://github.com/pearse1104/DevOpsCA2q1.git
+  121  cd DevOpsCA2q1
+  122  -la
+  123  ls -la
+  124  cat cicd.yml
+  125  mkdir -p .github/workflows
+  126  mv cicd.yml .github/workflows/cicd.yml
+  127  nano .github/workflos/cicd.yml
+  128  nano .github/workfloWs/cicd.yml
+  129  nano .github/workflows/cicd.yml
+  130  grep -E "html|needs:" .github/workflows/cicd.yml
+  131  git config --global user.name "Ridowu100"
+  132  git config -- global.user.email"ridowu100@gmail.com"
+  133  git remote set-url origin https://github.com/Ridowu100/DevOpsCA2q1.git
+  134  git branch -M main
+  135  git add .
+  136  git commit -m "Move cicd.yml to github/workflows and fix"
+  137  git push -u origin main
+  138  git config --global credential.helper store
+  139  git push -u origin main
+  140  echo "" >> index.html
+  141  git add index.html
+  142  git commit -m "Add blank line to index.html to trigger CICD"
+  143  whoami > Me.txt
+  144  history > History.txt
